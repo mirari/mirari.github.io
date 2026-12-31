@@ -1,0 +1,1 @@
+import{r}from"./rolldown-runtime.3_BB9ymo.js";var t=r({default:()=>o,emptyAddonName:()=>n,getAddonModule:()=>a,isEmptyAddon:()=>i,name:()=>e}),n=`virtual:valaxy-addons:empty`,e=n;function i(r){return r&&r.name===`virtual:valaxy-addons:empty`}function a(r){return r}var o={name:e};export{a as n,i as r,t};

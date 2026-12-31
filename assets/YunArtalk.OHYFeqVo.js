@@ -1,0 +1,1 @@
+import{A as e,F as s,S as a,X as o,nt as i}from"./framework.DjOL07PU.js";import"./chunks/vue-i18n.Rv_Jsag-.js";import"./client.Cff3gOGS.js";import{n,r,t}from"./addons.Dbm1FP4y.js";s();var c=e({__name:`YunArtalk`,setup(e){return r(t)||n(t).useArtalkWithOptions?.(),(e,s)=>{let n=i(`ArtalkClient`);return o(),a(n)}}});export{c as default};

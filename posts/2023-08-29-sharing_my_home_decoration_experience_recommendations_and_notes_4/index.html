@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="/favicon.svg">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    (function() {
+      var fallback = "zh-CN";
+      var supported = ["zh-CN", "en"];
+      var stored = '';
+      try { stored = localStorage.getItem('valaxy-locale') || ''; } catch (e) {}
+      var normalized = stored.trim().toLowerCase();
+      var matched = supported.find(function(lang) { return lang.toLowerCase() === normalized; });
+      document.documentElement.setAttribute('lang', matched || fallback);
+    })();
+    </script>
+    
+<script>
+    // Normalize legacy post links before Vue Router reads the initial URL.
+    if (/^\/posts\/[^/]+\/index$/.test(location.pathname)) {
+      history.replaceState(history.state, '', location.pathname.slice(0, -5) + location.search + location.hash)
+    }
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3550370964530707"
+          crossorigin="anonymous"></script>
+  <script type="module" crossorigin src="/assets/index.Dm1BedZ4.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.3_BB9ymo.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.DjOL07PU.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.Rv_Jsag-.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.xzS1LPyl.js">
+  <link rel="modulepreload" crossorigin href="/assets/dist.BZEPop-C.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.CdLSZ_Ce.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.APSXdbCp.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.BBtNG8-o.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.Cff3gOGS.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.DYQBMVaI.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.C2aAo2AS.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.BwxzqEUC.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.HraQB3Ar.js">
+  <link rel="modulepreload" crossorigin href="/assets/routeTransition.BXjyTcsA.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.DuYA91f3.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.Utj-CkEU.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.ITJ5Vkdg.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.DR1ACClD.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DUr8U8J7.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.D8Em3y06.js">
+  <link rel="modulepreload" crossorigin href="/assets/useTriggerId.DOJVwlbw.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.CSD9YqQU.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.CJHEJm3j.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.4DafxBH7.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.Dlv_229v.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.DoDSJNj_.css">
+<link rel="preload" href="/assets/floor-plan.CHHNkvYV.png" as="image">
+<link rel="preload" href="/assets/1.Dd57CgBk.png" as="image">
+<link rel="preload" href="/assets/thermostat-fault.C0yuzDSw.webp" as="image">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.D8Em3y06.js">
+<link rel="modulepreload" crossorigin href="/assets/post.BJl4LhVH.js">
+<link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.HraQB3Ar.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCard.DR1ACClD.js">
+<link rel="modulepreload" crossorigin href="/assets/YunAdBoard.ITJ5Vkdg.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCollectionMobile.D17D9ugY.js">
+<link rel="modulepreload" crossorigin href="/assets/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4.D4GMt8AR.js">
+<link rel="preload" href="/assets/IMG_20230831_085928.BhRB-Fdq.jpg" as="image">
+<link rel="preload" href="/assets/img_21.DgluLaLf.png" as="image">
+<link rel="preload" href="/assets/img_22.BnBodZJp.png" as="image">
+<link rel="preload" href="/assets/IMG_20220620_154357.B4uDTvDj.jpg" as="image">
+<link rel="preload" href="/assets/IMG_20220821_170741.D06SkSki.jpg" as="image">
+<link rel="preload" href="/assets/IMG_20220821_170750.C2OphZP-.jpg" as="image">
+<link rel="preload" href="/assets/WechatIMG1071051.DFYbvIil.jpg" as="image">
+<link rel="modulepreload" crossorigin href="/assets/ValaxyMain.CE_PRfJJ.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPageHeader.BGqjldc6.js">
+<link rel="modulepreload" crossorigin href="/assets/localMenu.D9CEgzA8.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPostMeta.Odcnjd8X.js">
+<link rel="modulepreload" crossorigin href="/assets/YunComment.CshfmK7a.js">
+<link rel="modulepreload" crossorigin href="/assets/YunOverlay.Utj-CkEU.js">
+<link rel="modulepreload" crossorigin href="/assets/YunFooter.BwxzqEUC.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8年2次装修，分享我的装修经验、建议与笔记(4.儿童房) - Mirari的小站</title>
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="1.全屋 2.玄关 3.厨房 4.儿童房 [[TOC]] 5.书房 6.客餐厅 7.主卧 8.卫生间 9.阳台 10.其他 北次卧做成了儿童房。 一片狼藉，贵在真实。 没有选择理论上采光更好的南次卧做儿童房，原因如下： 南次卧连接阳台，等于少了一面可以承载生活功能的墙。 对老人房来说，卧室只要有衣柜和床就够了，但对儿童房来说，应当具备有书桌书柜等所有功能家具。如果少一面墙，布局会非常局促。…">
+<meta property="og:description" content="1.全屋 2.玄关 3.厨房 4.儿童房 [[TOC]] 5.书房 6.客餐厅 7.主卧 8.卫生间 9.阳台 10.其他 北次卧做成了儿童房。 一片狼藉，贵在真实。 没有选择理论上采光更好的南次卧做儿童房，原因如下： 南次卧连接阳台，等于少了一面可以承载生活功能的墙。 对老人房来说，卧室只要有衣柜和床就够了，但对儿童房来说，应当具备有书桌书柜等所有功能家具。如果少一面墙，布局会非常局促。…">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="Mirari的小站">
+<meta property="og:title" content="8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)">
+<meta property="og:image" content="https://mirari.cc/assets/IMG_20230831_085928.BhRB-Fdq.jpg">
+<meta property="og:image:alt" content="8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="1.全屋 2.玄关 3.厨房 4.儿童房 [[TOC]] 5.书房 6.客餐厅 7.主卧 8.卫生间 9.阳台 10.其他 北次卧做成了儿童房。 一片狼藉，贵在真实。 没有选择理论上采光更好的南次卧做儿童房，原因如下： 南次卧连接阳台，等于少了一面可以承载生活功能的墙。 对老人房来说，卧室只要有衣柜和床就够了，但对儿童房来说，应当具备有书桌书柜等所有功能家具。如果少一面墙，布局会非常局促。…">
+<meta name="twitter:image" content="https://mirari.cc/assets/IMG_20230831_085928.BhRB-Fdq.jpg">
+<meta name="twitter:title" content="8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="generator" content="Valaxy 1.8.0">
+<link rel="alternate" type="application/rss+xml" title="Mirari的小站" href="https://mirari.cc/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Mirari的小站" href="https://mirari.cc/atom.xml">
+<link rel="canonical" href="https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent is-glass" data-v-51661797><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-51661797><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-51661797><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-51661797 data-v-ee296bd1><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-ee296bd1></div><!--]--></a><div class="hidden lg:contents" data-v-51661797><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="文章" title="文章" data-v-51661797 data-v-ee296bd1><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-ee296bd1></div><!--]--></a><a href="/sites/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="站点地图" title="站点地图" data-v-51661797 data-v-ee296bd1><!--[--><div class="i-ri-planet-line" aria-hidden="true" data-v-ee296bd1></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-51661797><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-51661797><!----><span class="font-light truncate">Mirari的小站</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-51661797><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-51661797><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-51661797><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><!----><div class="mt-12 md:mt-24 yun-layout-wrapper-content yun-layout-wrapper__content"><!--[--><div class="yun-layout-left gap-4 sticky top-$yun-margin-top w-80"><!--[--><!--[--><div class="yun-card flex-center overflow-hidden p-4 min-h-sm" flex="~ col gap-1" min-h="100px" bg="$va-c-bg-light" data-v-f9af8a39><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-f9af8a39><!--[--><div class="site-info gap-1 items-center text-center" flex="~ col" p="t-8"><a href="/about" class="site-author-avatar inline-flex-center"><div class="relative yun-author-avatar"><div class="absolute size-full avatar-bg bg-image-$yun-home-hero-image-background-image filter-blur-2xl op-30"></div><img class="rounded-full size-full bg-white dark:bg-white/20 p-1 m-0 absolute" src="/avatar.jpg" alt="作者头像"><span class="site-author-status absolute" title="所有的空闲时间都在打游戏">🎮</span></div></a><a href="/about" class="site-author-name font-black font-serif text-$va-c-text op-80 hover:op-100 flex-center">mirari</a><a href="/about/site" class="site-name text-lg leading-loose">Mirari的小站</a><p class="site-subtitle block op-70" text="xs">╮(╯▽╰)╭</p><div class="site-description">严重拖延症</div></div><div class="yun-gradient-line my-3"></div><nav class="site-nav has-hover-pill" text-xl><span class="site-nav-hover-pill" style="width:0px;height:0px;transform:translate3d(0px, 0px, 0);" aria-hidden="true"></span><a href="/archives/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="归档" aria-label="归档"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-archive-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-archive-fill" aria-hidden="true"></div><span class="text-xs">归档</span></div><span class="count text-base">46</span></a><a href="/categories/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="分类" aria-label="分类"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-folder-2-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-folder-2-fill" aria-hidden="true"></div><span class="text-xs">分类</span></div><span class="count text-base">6</span></a><a href="/tags/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="标签" aria-label="标签"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-price-tag-3-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-price-tag-3-fill" aria-hidden="true"></div><span class="text-xs">标签</span></div><span class="count text-base">58</span></a></nav><!--[--><div class="yun-gradient-line my-3"></div><div class="links-of-author"><!--[--><a class="links-of-author-item yun-icon-btn" rel="noopener" href="/atom.xml" title="RSS" aria-label="RSS" target="_blank" style="color:orange;"><div class="i-ri-rss-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://github.com/mirari" title="GitHub" aria-label="GitHub" target="_blank" style="color:#6e5494;"><div class="i-ri-github-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="mailto:clover4@gmail.com" title="电子邮件" aria-label="电子邮件" target="_blank" style="color:#8E71C1;"><div class="i-ri-mail-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://www.travellings.cn/go.html" title="Travelling" aria-label="Travelling" target="_blank" style="color:var(--va-c-text);"><div class="i-ri-train-line icon" aria-hidden="true"></div></a><!--]--></div><!--]--><!--[--><div class="yun-gradient-line my-3"></div><div class="yun-sidebar-links links flex-center flex-wrap gap-1" data-v-b812710e><!--[--><a href="/sites/" class="va-link yun-sidebar-link link-item yun-action-btn" title="站点地图" aria-label="站点地图" style="" data-v-b812710e><!--[--><div class="i-ri-planet-line icon" aria-hidden="true" data-v-b812710e></div><!--]--></a><a href="/links/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="友情链接" aria-label="友情链接" style="--yun-sidebar-link-accent:dodgerblue;" data-v-b812710e><!--[--><div class="i-ri-genderless-line icon" aria-hidden="true" data-v-b812710e></div><!--]--></a><!--]--></div><!--]--><!--]--></div><!----></div><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--]--><!--]--></div><!----><main class="yun-main lt-md:w-full" flex="~ center"><!--[--><div class="content w-full md:w-3xl lg:w-2xl xl:w-2xl 2xl:w-4xl" flex="~ col grow" p="lt-md:0"><div class="yun-card flex-center overflow-hidden yun-main-card" flex="col" min-h="100px" bg="$va-c-bg-light" m="0" style="" data-v-f9af8a39><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-f9af8a39><!--[--><!--[--><div class="yun-reading-actions"><div data-yun-author-note-actions></div><!----></div><!--]--><div class="mt-8 mb-4"><!--[--><header class="post-header" data-v-d1298d97><h1 class="post-title flex-center" p="2" text="center" font="serif bold" style="color:undefined" data-v-d1298d97><!--v-if--><span inline-flex class="leading-none" data-yun-vt-page-title="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4" data-v-d1298d97>8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)</span></h1></header><!--]--></div><!--[--><!--[--><!--[--><!--[--><!--[--><!----><div flex="~ center" text="sm" class="post-meta-col post-meta gap-4"><div class="post-time flex items-center gap-4"><span class="posted-time inline-flex-center gap-1" title="发表于2023-09-01 19:48:52"><div class="inline-block" i-ri-calendar-line></div><time class="op-80">2023-09-01</time></span><span class="edited-time inline-flex-center gap-1" title="更新于2024-11-28 10:33:09"><div i-ri-calendar-2-line></div><time class="op-80">2024-11-28</time></span></div><!--[--><!--]--><div class="inline-flex-center gap-4"><div class="inline-flex-center post-counter gap-4"><span class="word-count inline-flex-center gap-1" title="本文字数"><div class="inline-block" i-ri-file-word-line></div><span class="op-80">1.2k</span></span><span class="reading-time inline-flex-center gap-1" title="阅读时长"><div i-ri-timer-line></div><time class="op-80">5m</time></span></div><div class="inline-flex gap-4" text="sm" h="5"><div inline-flex justify="center" items="center" title="阅读次数"><div inline-flex i-ri-eye-line></div><span ml-1 inline-flex class="waline-pageview-count op-80" data-path="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4"></span></div><div inline-flex justify="center" items="center" title="评论数"><div inline-flex i-ri-chat-4-line></div><span ml-1 inline-flex class="waline-comment-count op-80" data-path="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4"></span></div></div><!----><!----></div></div><!--]--><!----><div class="inline-flex mt-2" text="sm" py="1"><a href="/categories?category=%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0" class="yun-post-badge post-category inline-flex-center text-xs" px-2 h="7" border rounded-full><div m="x-1" inline-flex i-ri-folder-2-line></div><span>学习笔记</span></a><span mx="2"></span><div class="post-tags inline-flex" items="center" gap="1" flex="wrap 1" justify="end"><!--[--><a href="/tags/?tag=%E8%A3%85%E4%BF%AE" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>装修</span></a><!--]--></div></div><!--]--><!--]--><!--]--><!--]--><div p="x-4 b-8" class="sm:px-6 md:px-10 lg:px-12 2xl:px-16" w="full"><!--[--><!--[--><!--]--><!--[--><article class="markdown-body"><!--[--><!----><!----><!--[--><!--]--><!--[--><h1 id="目录" tabindex="-1">目录 <a class="header-anchor" href="#目录" aria-label="Permalink to &quot;目录&quot;">​</a></h1><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes">1.全屋</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_2">2.玄关</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_3">3.厨房</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4">4.儿童房</a></p><nav class="table-of-contents"><ul><li><a href="#儿童房">儿童房</a><ul><li><a href="#儿童房窗帘">儿童房窗帘</a></li></ul></li></ul></nav><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_5">5.书房</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_6">6.客餐厅</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_7">7.主卧</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_8">8.卫生间</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_9">9.阳台</a></p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_10">10.其他</a></p><h2 id="儿童房" tabindex="-1">儿童房 <a class="header-anchor" href="#儿童房" aria-label="Permalink to &quot;儿童房&quot;">​</a></h2><p>北次卧做成了儿童房。</p><figure><img src="/assets/IMG_20230831_085928.BhRB-Fdq.jpg" alt="" loading="lazy" decoding="async"></figure><p>一片狼藉，贵在真实。</p><p>没有选择理论上采光更好的南次卧做儿童房，原因如下：</p><ul><li>南次卧连接阳台，等于少了一面可以承载生活功能的墙。</li></ul><p>对老人房来说，卧室只要有衣柜和床就够了，但对儿童房来说，应当具备有书桌书柜等所有功能家具。如果少一面墙，布局会非常局促。</p><ul><li>南次卧侧的阳台是生活阳台，与阳台水槽相邻，可能存在噪音。</li></ul><p>虽然实际使用时洗烘几乎没有噪音，但从动线上来说，南次卧做老人房更合适，老人也会对采光更敏感一些。</p><p>实际体验下来，因为是高层，北次卧的采光也非常好。</p><p>儿童房的墙布是全屋唯一不同的，选择了活泼的浅黄色。</p><hr><p>我对儿童房的要求是：</p><p>不要为儿童房设计难以改动的儿童元素，比如具象的人物图案，会容易看腻。</p><p>要有书桌，包含学龄期间所有功能家具。</p><p>原本全屋定制也做了儿童房的设计，是很常规的榻榻米套装。改了几个方案都不满意，总感觉差了一口气。</p><p>我提了2个要求：</p><ol><li>自然光要从左手边打入。</li></ol><p>这样才能方便孩子白天写作业。这样一来书桌基本只能设计在东北角。</p><ol start="2"><li>床要做成上床下空。</li></ol><p>因为孩子对层高并不如成年人那么敏感，要在有限的房间尺寸里偷空间，高床是一个极好的选择。</p><p>与常见的高低床不同，单娃的我要求是底下能空出来灵活用途。在低龄时，底下可以做孩子的秘密基地。长大以后，也可以改作衣柜、书桌。</p><p>这个想法是从逯薇的树屋完善的。但是树屋施工难度较高，全屋定制也没有这个制作能力。</p><p>所以后来我只能到处找成品家具，最后在宜家找到了类似的创意。</p><figure><img src="/assets/img_21.DgluLaLf.png" alt="" loading="lazy" decoding="async"></figure><p>上面是床，下面是游玩空间，可以营造基地感。</p><figure><img src="/assets/img_22.BnBodZJp.png" alt="" loading="lazy" decoding="async"></figure><p><a href="https://www.ikea.cn/cn/zh/p/kura-ku-la-liang-yong-chuang-bai-se-song-mu-50266506/" target="_blank" rel="noreferrer">宜家库拉两用床</a></p><p>可惜因为房间尺寸问题，否决了这个方案。但是，宜家给了我一个新启发。</p><hr><p>我意识到：</p><p>在新房的所有房间里，儿童房其实是最需要灵活性的一个房间。</p><p>因为孩子的成长变化最大，从婴儿到幼儿园、小学、高中，对房间的布局、功能需求完全不同。</p><p>所以，我不应该用定制家具、尤其是榻榻米这样的固定家具来限制死房间的格局。</p><p>(比如现在娃还需要跟大人睡，就算买了床也是空置的，还不如在床的位置放一块爬爬垫给娃玩耍用。)</p><p>于是我决定在全屋定制中排除儿童房，改用宜家成品家具布置。</p><p>最后整个儿童房的家具，包括衣柜、书架、书桌，一共7000左右。</p><figure><img src="/assets/IMG_20220620_154357.B4uDTvDj.jpg" alt="" loading="lazy" decoding="async"></figure><figure><img src="/assets/IMG_20220821_170741.D06SkSki.jpg" alt="" loading="lazy" decoding="async"></figure><figure><img src="/assets/IMG_20220821_170750.C2OphZP-.jpg" alt="" loading="lazy" decoding="async"></figure><p>顺便一提，宜家的设计服务体验很不错，通过网页、小程序、企业微信都可以直接免费真人沟通。</p><p>我在线下拍到的一个灵感，一直找不到在哪里买，回家以后在微信上免费咨询了宜家的设计师后找到了。</p><p>儿童房的爬爬垫拯救了客厅，如果没有它，那被一堆玩具乱得无处落脚的一定是客厅。</p><h3 id="儿童房窗帘" tabindex="-1">儿童房窗帘 <a class="header-anchor" href="#儿童房窗帘" aria-label="Permalink to &quot;儿童房窗帘&quot;">​</a></h3><p>顺便再提一下窗帘。</p><figure><img src="/assets/WechatIMG1071051.DFYbvIil.jpg" alt="" loading="lazy" decoding="async"></figure><p>这张图上其他的布局都还不错，很类似我目前的布局。但最大的败笔就是窗帘。</p><p>也许静态图一眼看不出，但用起来就会发现这窗帘几乎就是摆设，只会积灰和藏小虫子。</p><p>儿童房是一个全功能的房间，空间本就十分紧张。</p><p>这种传统拉帘一装，靠窗这面墙的垂直空间就全废了，床和桌之类的家具也没法贴墙，进一步增多卫生死角。</p><p>所以强烈建议选择只安装到窗内的百叶帘。</p><p><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_5">下一篇：5.书房</a></p><!--]--><!--]--><!----><!--[--><div m="y-4" class="is-continued end flex justify-center items-center"><hr class="line inline-flex" w="full" m="!y-2"><span p="x-4" font="bold" class="whitespace-nowrap">To Be Continued.</span><hr class="line inline-flex" w="full" m="!y-2"></div><!--]--></article><!--]--><!--[--><!--[--><!--[--><!----><ul class="post-copyright" m="y-4"><li class="post-copyright-author"><strong>本文作者：</strong><span>mirari</span></li><li class="post-copyright-link"><strong>本文链接：</strong><a href="https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/" target="_blank" rel="noopener noreferrer" title="本文链接">https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/</a></li><li class="post-copyright-license"><strong>版权声明：</strong><span>本博客所有文章除特别声明外，均默认采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener" title="CC BY-NC-SA 4.0 ">CC BY-NC-SA</a> 许可协议。</span></li></ul><!--]--><!--]--><!--]--><!--]--></div><!--]--></div><!----></div><!--[--><!--[--><!--]--><!--[--><nav class="post-nav" aria-label="文章导航"><div class="post-nav-item"><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_3/" class="post-nav-link post-nav-prev" title="8年2次装修，分享我的装修经验、建议与笔记(3.厨房)"><span class="icon i-ri-arrow-left-s-line" aria-hidden="true"></span><span class="title">8年2次装修，分享我的装修经验、建议与笔记(3.厨房)</span></a></div><div class="post-nav-item"><a href="/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_5/" class="post-nav-link post-nav-next" title="8年2次装修，分享我的装修经验、建议与笔记(5.书房)"><span class="title">8年2次装修，分享我的装修经验、建议与笔记(5.书房)</span><span class="icon i-ri-arrow-right-s-line" aria-hidden="true"></span></a></div></nav><!--]--><!--[--><!--]--><!--[--><div class="yun-card flex-center overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4" data-v-f9af8a39><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-f9af8a39><!--[--><div class="w-full"><!----></div><!--]--></div><!----></div><!--]--><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--[--><!--]--><!--[--><!--]--><!--]--></div><!--]--></main><!--[--><!----><!----><!----><!--]--><!--]--><!--[--><!----><!----><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14" bg="white dark:$va-c-bg-soft" text="center sm"><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><div class="beian" m="y-2"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">浙ICP备2023039981号-2</a><!--[--><span mx-2>|</span><a href="https://beian.mps.gov.cn/#/query/webSearch?code=33010502013828" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-1"><img src="https://beian.mps.gov.cn/web/assets/logo01.6189a29f.png" alt="备案图标" class="w-4 h-4 inline-block"> 浙公网安备33010502013828号</a><!--]--></div><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2017 - <!--]--> 2026</span><!----><span>mirari</span></div><!----><!--[--><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true},"site":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://mirari.cc/#identity","@type":"Person","email":"clover4@gmail.com","name":"mirari","url":"https://mirari.cc/","image":{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#/schema/image/1"},"sameAs":["https://github.com/mirari","https://www.travellings.cn/go.html"]},{"@id":"https://mirari.cc/#website","@type":"WebSite","description":"严重拖延症","inLanguage":"zh-CN","name":"Mirari的小站","url":"https://mirari.cc/","publisher":{"@id":"https://mirari.cc/#identity"}},{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#webpage","@type":"WebPage","dateModified":"2024-11-28T02:33:09.000Z","datePublished":"2023-09-01T11:48:52.000Z","description":"1.全屋 2.玄关 3.厨房 4.儿童房 [[TOC]] 5.书房 6.客餐厅 7.主卧 8.卫生间 9.阳台 10.其他 北次卧做成了儿童房。 一片狼藉，贵在真实。 没有选择理论上采光更好的南次卧做儿童房，原因如下： 南次卧连接阳台，等于少了一面可以承载生活功能的墙。 对老人房来说，卧室只要有衣柜和床就够了，但对儿童房来说，应当具备有书桌书柜等所有功能家具。如果少一面墙，布局会非常局促。…","name":"8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)","url":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/","breadcrumb":{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#breadcrumb"},"isPartOf":{"@id":"https://mirari.cc/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/"]}]},{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#article","dateModified":"2024-11-28T02:33:09.000Z","datePublished":"2023-09-01T11:48:52.000Z","description":"1.全屋 2.玄关 3.厨房 4.儿童房 [[TOC]] 5.书房 6.客餐厅 7.主卧 8.卫生间 9.阳台 10.其他 北次卧做成了儿童房。 一片狼藉，贵在真实。 没有选择理论上采光更好的南次卧做儿童房，原因如下： 南次卧连接阳台，等于少了一面可以承载生活功能的墙。 对老人房来说，卧室只要有衣柜和床就够了，但对儿童房来说，应当具备有书桌书柜等所有功能家具。如果少一面墙，布局会非常局促。…","headline":"8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)","inLanguage":"zh-CN","thumbnailUrl":"https://mirari.cc/assets/IMG_20230831_085928.BhRB-Fdq.jpg","url":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/","@type":["Article","BlogPosting"],"author":{"@id":"https://mirari.cc/#identity"},"image":{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#/schema/image/2"},"isPartOf":{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#webpage"},"mainEntityOfPage":{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#webpage"},"publisher":{"@id":"https://mirari.cc/#identity"}},{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Mirari的小站","item":"https://mirari.cc/","position":1},{"@type":"ListItem","name":"Posts","item":"https://mirari.cc/posts/","position":2},{"@type":"ListItem","name":"8年2次装修，分享我的装修经验、建议与笔记(4.儿童房)","item":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/","position":3}]},{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#/schema/image/1","@type":"ImageObject","contentUrl":"https://mirari.cc/avatar.jpg","inLanguage":"zh-CN","url":"https://mirari.cc/avatar.jpg"},{"@id":"https://mirari.cc/posts/2023-08-29-sharing_my_home_decoration_experience_recommendations_and_notes_4/#/schema/image/2","@type":"ImageObject","contentUrl":"https://mirari.cc/assets/IMG_20230831_085928.BhRB-Fdq.jpg","inLanguage":"zh-CN","url":"https://mirari.cc/assets/IMG_20230831_085928.BhRB-Fdq.jpg"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+
+</body>
+</html>

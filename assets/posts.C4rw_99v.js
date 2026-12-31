@@ -1,0 +1,1 @@
+import{A as e,F as o,O as n,S as r,X as i,mt as a}from"./framework.DjOL07PU.js";import{t}from"./YunLayoutWrapper.HraQB3Ar.js";import{t as s}from"./YunPostList.IBIQLIPC.js";import"./chunks/vue-i18n.Rv_Jsag-.js";o();var c=e({__name:`posts`,setup(e){return(e,o)=>{let c=s,l=t;return i(),r(l,null,{default:a(()=>[n(c)]),_:1})}}});export{c as default};

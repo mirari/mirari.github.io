@@ -1,0 +1,1 @@
+import{A as e,F as s,X as a,w as o,x as i}from"./framework.DjOL07PU.js";import"./chunks/vue-i18n.Rv_Jsag-.js";import"./client.Cff3gOGS.js";import{n,r,t}from"./addons.Dbm1FP4y.js";s();var c=e({__name:`YunTwikoo`,setup(e){return r(t)||n(t).useTwikooWithOptions(),(e,s)=>(a(),o(`div`,null,[...s[0]||=[i(`div`,{id:`tcomment`,w:`full`},null,-1)]]))}});export{c as default};
